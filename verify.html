@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>UCB Authentication</title>
+
+    <!-- Google Font (Luxury Feel) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #0d0d0d;
+        color: #ffffff;
+        font-family: "Montserrat", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+      }
+
+      .container {
+        max-width: 500px;
+        padding: 40px 20px;
+      }
+
+      .brand {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        letter-spacing: 6px;
+        margin-bottom: 40px;
+      }
+
+      .status {
+        font-size: 0.8rem;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+        color: #aaaaaa;
+      }
+
+      .verified {
+        font-size: 1.2rem;
+        font-weight: 500;
+        letter-spacing: 2px;
+        margin-bottom: 40px;
+      }
+
+      .product-number {
+        font-family: "Playfair Display", serif;
+        font-size: 4rem;
+        margin: 20px 0 5px 0;
+      }
+
+      .out-of {
+        font-size: 0.8rem;
+        letter-spacing: 2px;
+        color: #888;
+        margin-bottom: 30px;
+      }
+
+      .collection {
+        font-size: 0.9rem;
+        letter-spacing: 2px;
+        margin-bottom: 30px;
+      }
+
+      .divider {
+        width: 50px;
+        height: 1px;
+        background: #444;
+        margin: 30px auto;
+      }
+
+      .description {
+        font-size: 0.8rem;
+        color: #999;
+        line-height: 1.8;
+        letter-spacing: 1px;
+      }
+
+      .footer {
+        margin-top: 40px;
+        font-size: 0.7rem;
+        letter-spacing: 3px;
+        color: #666;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="brand">UCB WRLD</div>
+
+      <div class="status">AUTHENTICATION</div>
+      <div class="verified">✔ VERIFIED AUTHENTIC PRODUCT</div>
+
+      <div class="product-number" id="product-number">028</div>
+      <div class="out-of" id="product-total">OUT OF 050</div>
+
+      <div class="collection" id="product-collection">IDENTITY SERIES 028</div>
+
+      <div class="divider"></div>
+
+      <div class="description">
+        This piece is part of a limited release.<br />
+        Each item carries a unique identification code.<br />
+        No restock will be made.
+      </div>
+
+      <div class="footer">— UNCREBRO WORLD —</div>
+    </div>
+
+    <script src="verify.js"></script>
+  </body>
+</html>
